@@ -1,5 +1,5 @@
 const express=require('express')
-const { SingUp, Login, ChangePassword } = require('../Controler/USerRegter')
+const { SingUp, Login, ChangePassword } = require('../Controler/UserRegter')
 const router=express.Router()
 
 router.post("/Singh",SingUp)
